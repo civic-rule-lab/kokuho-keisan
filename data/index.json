@@ -2,7 +2,7 @@
   "$schema": "/data/schema/index.schema.json",
   "title": "kokuho-keisan.jp 自治体制度データ カタログ",
   "description": "kokuho-keisan.jp が配信する自治体ごとの制度データ（JSON）の索引。各ファイルの所在・年度・検証状態を列挙する。値の来歴（出典 URL・検証日・検証方法）は各 JSON の meta（kokuho）または source（その他の制度）にある。",
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-12-07",
   "catalogSchemaVersion": "1.0",
   "canonical": "https://kokuho-keisan.jp/data/index.json",
   "baseUrl": "https://kokuho-keisan.jp",
@@ -37,9 +37,9 @@
       "fileCount": 3466,
       "statusCount": {
         "needs_update": 10,
-        "provisional": 57,
+        "provisional": 56,
         "unverified": 674,
-        "verified": 2725
+        "verified": 2726
       }
     },
     {
@@ -96800,11 +96800,11 @@
           "url": "/data/municipalities/sera/kokuho-2026.json",
           "listed": true,
           "schemaVersion": "2.0",
-          "status": "provisional",
-          "verifiedAt": null,
+          "status": "verified",
+          "verifiedAt": "2026-12-08",
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
-          "updatedAt": "2026-08-31T00:00:00.000Z"
+          "updatedAt": "2026-12-08T00:00:00.000Z"
         },
         {
           "system": "jumin",
