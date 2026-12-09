@@ -37,9 +37,9 @@
       "fileCount": 3466,
       "statusCount": {
         "needs_update": 10,
-        "provisional": 53,
+        "provisional": 52,
         "unverified": 674,
-        "verified": 2729
+        "verified": 2730
       }
     },
     {
@@ -9166,11 +9166,11 @@
           "url": "/data/municipalities/hidaka-hokkaido/kokuho-2026.json",
           "listed": true,
           "schemaVersion": "2.0",
-          "status": "provisional",
-          "verifiedAt": null,
+          "status": "verified",
+          "verifiedAt": "2026-12-09",
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
-          "updatedAt": "2026-06-03T00:00:00.000Z"
+          "updatedAt": "2026-12-09T00:00:00.000Z"
         },
         {
           "system": "kaigo",
