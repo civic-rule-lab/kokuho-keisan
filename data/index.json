@@ -48,10 +48,10 @@
       "fiscalYears": [
         2026
       ],
-      "fileCount": 1389,
+      "fileCount": 1405,
       "statusCount": {
         "inferred": 1161,
-        "verified": 228
+        "verified": 244
       }
     },
     {
@@ -93,7 +93,7 @@
   ],
   "counts": {
     "municipalities": 1734,
-    "files": 8380,
+    "files": 8396,
     "warnings": 1163,
     "warningsByKind": {
       "file_not_in_registry_systems": 1163
@@ -124378,6 +124378,7 @@
       "page": "/okinawa/naha/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124405,6 +124406,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/naha/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -124441,6 +124454,7 @@
       "page": "/okinawa/ginowan/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124468,6 +124482,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/ginowan/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -124504,6 +124530,7 @@
       "page": "/okinawa/ishigaki/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124531,6 +124558,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/ishigaki/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -124567,6 +124606,7 @@
       "page": "/okinawa/urasoe/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124594,6 +124634,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/urasoe/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -124693,6 +124745,7 @@
       "page": "/okinawa/itoman/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124720,6 +124773,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/itoman/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -124756,6 +124821,7 @@
       "page": "/okinawa/okinawashi/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124783,6 +124849,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/okinawashi/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -124819,6 +124897,7 @@
       "page": "/okinawa/tomigusuku/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124846,6 +124925,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/tomigusuku/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -124882,6 +124973,7 @@
       "page": "/okinawa/uruma/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124909,6 +125001,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/uruma/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -124945,6 +125049,7 @@
       "page": "/okinawa/miyakojima/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -124972,6 +125077,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/miyakojima/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -125575,6 +125692,7 @@
       "page": "/okinawa/ie/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -125602,6 +125720,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/ie/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -125638,6 +125768,7 @@
       "page": "/okinawa/yomitan/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -125665,6 +125796,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/yomitan/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -125764,6 +125907,7 @@
       "page": "/okinawa/chatan/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -125791,6 +125935,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/chatan/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -125890,6 +126046,7 @@
       "page": "/okinawa/nakagusuku/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -125917,6 +126074,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/nakagusuku/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -125953,6 +126122,7 @@
       "page": "/okinawa/nishihara/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -125980,6 +126150,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/nishihara/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -126016,6 +126198,7 @@
       "page": "/okinawa/yonabaru/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -126043,6 +126226,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/yonabaru/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -126079,6 +126274,7 @@
       "page": "/okinawa/haebaru/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -126106,6 +126302,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/haebaru/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
