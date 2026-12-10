@@ -48,10 +48,10 @@
       "fiscalYears": [
         2026
       ],
-      "fileCount": 1328,
+      "fileCount": 1369,
       "statusCount": {
         "inferred": 1161,
-        "verified": 167
+        "verified": 208
       }
     },
     {
@@ -93,7 +93,7 @@
   ],
   "counts": {
     "municipalities": 1734,
-    "files": 8319,
+    "files": 8360,
     "warnings": 1163,
     "warningsByKind": {
       "file_not_in_registry_systems": 1163
@@ -40583,6 +40583,7 @@
       "page": "/chiba/choshi/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -40610,6 +40611,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/choshi/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -40646,6 +40659,7 @@
       "page": "/chiba/ichikawa/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -40673,6 +40687,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-05-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/ichikawa/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -40785,6 +40811,7 @@
       "page": "/chiba/tateyama/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -40812,6 +40839,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/tateyama/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -40848,6 +40887,7 @@
       "page": "/chiba/kisarazu/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -40875,6 +40915,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kisarazu/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -40911,6 +40963,7 @@
       "page": "/chiba/matsudo/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -40938,6 +40991,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-06-12T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/matsudo/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -40974,6 +41039,7 @@
       "page": "/chiba/noda/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41001,6 +41067,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/noda/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41037,6 +41115,7 @@
       "page": "/chiba/mobara/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41064,6 +41143,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/mobara/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41100,6 +41191,7 @@
       "page": "/chiba/narita/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41127,6 +41219,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/narita/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41163,6 +41267,7 @@
       "page": "/chiba/sakura/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41190,6 +41295,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/sakura/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41226,6 +41343,7 @@
       "page": "/chiba/togane/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41253,6 +41371,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/togane/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41289,6 +41419,7 @@
       "page": "/chiba/asahishi/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41316,6 +41447,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/asahishi/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41352,6 +41495,7 @@
       "page": "/chiba/narashino/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41379,6 +41523,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/narashino/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41415,6 +41571,7 @@
       "page": "/chiba/kashiwa/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41442,6 +41599,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-05-15T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kashiwa/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41478,6 +41647,7 @@
       "page": "/chiba/katsuura/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41505,6 +41675,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/katsuura/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41604,6 +41786,7 @@
       "page": "/chiba/nagareyama/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41631,6 +41814,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/nagareyama/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41667,6 +41862,7 @@
       "page": "/chiba/yachiyo/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41694,6 +41890,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-07-23T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/yachiyo/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41730,6 +41938,7 @@
       "page": "/chiba/abiko/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41757,6 +41966,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-05-18T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/abiko/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41793,6 +42014,7 @@
       "page": "/chiba/kamogawa/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41820,6 +42042,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kamogawa/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41856,6 +42090,7 @@
       "page": "/chiba/kamagaya/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41883,6 +42118,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kamagaya/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41919,6 +42166,7 @@
       "page": "/chiba/kimitsu/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -41946,6 +42194,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kimitsu/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -41982,6 +42242,7 @@
       "page": "/chiba/futtsu/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42009,6 +42270,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-05-18T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/futtsu/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42045,6 +42318,7 @@
       "page": "/chiba/urayasu/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42072,6 +42346,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/urayasu/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42108,6 +42394,7 @@
       "page": "/chiba/yotsukaido/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42135,6 +42422,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/yotsukaido/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42171,6 +42470,7 @@
       "page": "/chiba/sodegaura/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42198,6 +42498,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/sodegaura/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42234,6 +42546,7 @@
       "page": "/chiba/yachimata/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42261,6 +42574,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/yachimata/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42297,6 +42622,7 @@
       "page": "/chiba/inzai/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42324,6 +42650,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/inzai/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42360,6 +42698,7 @@
       "page": "/chiba/shiroi/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42387,6 +42726,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/shiroi/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42423,6 +42774,7 @@
       "page": "/chiba/tomisato/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42450,6 +42802,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/tomisato/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42549,6 +42913,7 @@
       "page": "/chiba/sosa/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42576,6 +42941,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/sosa/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42612,6 +42989,7 @@
       "page": "/chiba/katori/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42639,6 +43017,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-18T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/katori/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42738,6 +43128,7 @@
       "page": "/chiba/isumi/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42765,6 +43156,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/isumi/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42801,6 +43204,7 @@
       "page": "/chiba/oamishirasato/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42828,6 +43232,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/oamishirasato/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42864,6 +43280,7 @@
       "page": "/chiba/shisui/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42891,6 +43308,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/shisui/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42927,6 +43356,7 @@
       "page": "/chiba/sakaecho/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -42954,6 +43384,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/sakaecho/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -42990,6 +43432,7 @@
       "page": "/chiba/kozaki/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -43017,6 +43460,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kozaki/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -43053,6 +43508,7 @@
       "page": "/chiba/tako/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -43080,6 +43536,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/tako/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -43179,6 +43647,7 @@
       "page": "/chiba/kujukuri/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -43206,6 +43675,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kujukuri/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -43242,6 +43723,7 @@
       "page": "/chiba/shibayama/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -43269,6 +43751,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/shibayama/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -43746,6 +44240,7 @@
       "page": "/chiba/otakicho/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -43773,6 +44268,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/otakicho/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -43809,6 +44316,7 @@
       "page": "/chiba/onjuku/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -43836,6 +44344,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/onjuku/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -43872,6 +44392,7 @@
       "page": "/chiba/kyonan/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -43899,6 +44420,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-10-02T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kyonan/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
