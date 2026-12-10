@@ -37,9 +37,9 @@
       "fileCount": 3466,
       "statusCount": {
         "needs_update": 10,
-        "provisional": 50,
+        "provisional": 49,
         "unverified": 674,
-        "verified": 2732
+        "verified": 2733
       }
     },
     {
@@ -3622,11 +3622,11 @@
           "url": "/data/municipalities/kuromatsunai/kokuho-2026.json",
           "listed": true,
           "schemaVersion": "2.0",
-          "status": "provisional",
-          "verifiedAt": null,
+          "status": "verified",
+          "verifiedAt": "2026-12-10",
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
-          "updatedAt": "2026-06-03T00:00:00.000Z"
+          "updatedAt": "2026-12-10T00:00:00.000Z"
         },
         {
           "system": "kaigo",
