@@ -48,10 +48,10 @@
       "fiscalYears": [
         2026
       ],
-      "fileCount": 1440,
+      "fileCount": 1441,
       "statusCount": {
         "inferred": 1161,
-        "verified": 279
+        "verified": 280
       }
     },
     {
@@ -93,7 +93,7 @@
   ],
   "counts": {
     "municipalities": 1734,
-    "files": 8431,
+    "files": 8432,
     "warnings": 1163,
     "warningsByKind": {
       "file_not_in_registry_systems": 1163
@@ -101210,6 +101210,7 @@
       "page": "/tokushima/kamikatsu/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -101237,6 +101238,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-07T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/kamikatsu/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
