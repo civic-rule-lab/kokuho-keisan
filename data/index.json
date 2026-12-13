@@ -48,10 +48,10 @@
       "fiscalYears": [
         2026
       ],
-      "fileCount": 1457,
+      "fileCount": 1470,
       "statusCount": {
         "inferred": 1161,
-        "verified": 296
+        "verified": 309
       }
     },
     {
@@ -93,7 +93,7 @@
   ],
   "counts": {
     "municipalities": 1734,
-    "files": 8448,
+    "files": 8461,
     "warnings": 1163,
     "warningsByKind": {
       "file_not_in_registry_systems": 1163
@@ -56755,6 +56755,7 @@
       "page": "/fukui/fukui/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -56782,6 +56783,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-06-08T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/fukui/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -56818,6 +56831,7 @@
       "page": "/fukui/tsuruga/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -56845,6 +56859,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-08-31T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/tsuruga/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -56881,6 +56907,7 @@
       "page": "/fukui/obama/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -56908,6 +56935,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-08-31T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/obama/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57007,6 +57046,7 @@
       "page": "/fukui/katsuyama/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57034,6 +57074,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-01T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/katsuyama/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57070,6 +57122,7 @@
       "page": "/fukui/sabae/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57097,6 +57150,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-03T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/sabae/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57133,6 +57198,7 @@
       "page": "/fukui/awara/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57160,6 +57226,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-08-31T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/awara/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57196,6 +57274,7 @@
       "page": "/fukui/echizen/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57223,6 +57302,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-01T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/echizen/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57259,6 +57350,7 @@
       "page": "/fukui/sakaifukui/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57286,6 +57378,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-01T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/sakaifukui/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57322,6 +57426,7 @@
       "page": "/fukui/eiheiji/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57349,6 +57454,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-08-31T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/eiheiji/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57385,6 +57502,7 @@
       "page": "/fukui/ikedafukui/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57412,6 +57530,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-01T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/ikedafukui/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57511,6 +57641,7 @@
       "page": "/fukui/echizencho/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57538,6 +57669,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-08-31T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/echizencho/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57637,6 +57780,7 @@
       "page": "/fukui/takahamafukui/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57664,6 +57808,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-01T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/takahamafukui/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
@@ -57700,6 +57856,7 @@
       "page": "/fukui/ooi/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -57727,6 +57884,18 @@
           "validFrom": "2026-04-01",
           "validUntil": "2027-03-31",
           "updatedAt": "2026-09-01T00:00:00.000Z"
+        },
+        {
+          "system": "jumin",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/ooi/jumin-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
         },
         {
           "system": "kaigo",
