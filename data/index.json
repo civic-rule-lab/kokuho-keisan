@@ -50,8 +50,8 @@
       ],
       "fileCount": 1470,
       "statusCount": {
-        "inferred": 1091,
-        "verified": 379
+        "inferred": 1086,
+        "verified": 384
       }
     },
     {
@@ -94,9 +94,9 @@
   "counts": {
     "municipalities": 1734,
     "files": 8461,
-    "warnings": 1093,
+    "warnings": 1088,
     "warningsByKind": {
-      "file_not_in_registry_systems": 1093
+      "file_not_in_registry_systems": 1088
     }
   },
   "municipalities": [
@@ -92747,6 +92747,7 @@
       "page": "/tottori/tottori/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -92779,9 +92780,9 @@
           "system": "jumin",
           "fiscalYear": 2026,
           "url": "/data/municipalities/tottori/jumin-2026.json",
-          "listed": false,
+          "listed": true,
           "schemaVersion": "1.0",
-          "status": "inferred",
+          "status": "verified",
           "verifiedAt": null,
           "validFrom": null,
           "validUntil": null,
@@ -92897,6 +92898,7 @@
       "page": "/tottori/kurayoshi/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -92929,9 +92931,9 @@
           "system": "jumin",
           "fiscalYear": 2026,
           "url": "/data/municipalities/kurayoshi/jumin-2026.json",
-          "listed": false,
+          "listed": true,
           "schemaVersion": "1.0",
-          "status": "inferred",
+          "status": "verified",
           "verifiedAt": null,
           "validFrom": null,
           "validUntil": null,
@@ -92972,6 +92974,7 @@
       "page": "/tottori/sakaiminato/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -93004,9 +93007,9 @@
           "system": "jumin",
           "fiscalYear": 2026,
           "url": "/data/municipalities/sakaiminato/jumin-2026.json",
-          "listed": false,
+          "listed": true,
           "schemaVersion": "1.0",
-          "status": "inferred",
+          "status": "verified",
           "verifiedAt": null,
           "validFrom": null,
           "validUntil": null,
@@ -93122,6 +93125,7 @@
       "page": "/tottori/wakasacho/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -93154,9 +93158,9 @@
           "system": "jumin",
           "fiscalYear": 2026,
           "url": "/data/municipalities/wakasacho/jumin-2026.json",
-          "listed": false,
+          "listed": true,
           "schemaVersion": "1.0",
-          "status": "inferred",
+          "status": "verified",
           "verifiedAt": null,
           "validFrom": null,
           "validUntil": null,
@@ -93497,6 +93501,7 @@
       "page": "/tottori/kotoura/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -93529,9 +93534,9 @@
           "system": "jumin",
           "fiscalYear": 2026,
           "url": "/data/municipalities/kotoura/jumin-2026.json",
-          "listed": false,
+          "listed": true,
           "schemaVersion": "1.0",
-          "status": "inferred",
+          "status": "verified",
           "verifiedAt": null,
           "validFrom": null,
           "validUntil": null,
@@ -130689,12 +130694,6 @@
     },
     {
       "kind": "file_not_in_registry_systems",
-      "citySlug": "kotoura",
-      "file": "jumin-2026.json",
-      "system": "jumin"
-    },
-    {
-      "kind": "file_not_in_registry_systems",
       "citySlug": "koumi",
       "file": "jumin-2026.json",
       "system": "jumin"
@@ -130792,12 +130791,6 @@
     {
       "kind": "file_not_in_registry_systems",
       "citySlug": "kurate",
-      "file": "jumin-2026.json",
-      "system": "jumin"
-    },
-    {
-      "kind": "file_not_in_registry_systems",
-      "citySlug": "kurayoshi",
       "file": "jumin-2026.json",
       "system": "jumin"
     },
@@ -132651,12 +132644,6 @@
     },
     {
       "kind": "file_not_in_registry_systems",
-      "citySlug": "sakaiminato",
-      "file": "jumin-2026.json",
-      "system": "jumin"
-    },
-    {
-      "kind": "file_not_in_registry_systems",
       "citySlug": "sakaki",
       "file": "jumin-2026.json",
       "system": "jumin"
@@ -133899,12 +133886,6 @@
     },
     {
       "kind": "file_not_in_registry_systems",
-      "citySlug": "tottori",
-      "file": "jumin-2026.json",
-      "system": "jumin"
-    },
-    {
-      "kind": "file_not_in_registry_systems",
       "citySlug": "toyne",
       "file": "jumin-2026.json",
       "system": "jumin"
@@ -134206,12 +134187,6 @@
     {
       "kind": "file_not_in_registry_systems",
       "citySlug": "wajima",
-      "file": "jumin-2026.json",
-      "system": "jumin"
-    },
-    {
-      "kind": "file_not_in_registry_systems",
-      "citySlug": "wakasacho",
       "file": "jumin-2026.json",
       "system": "jumin"
     },
