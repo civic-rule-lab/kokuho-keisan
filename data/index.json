@@ -84,16 +84,16 @@
       "fiscalYears": [
         2026
       ],
-      "fileCount": 66,
+      "fileCount": 67,
       "statusCount": {
         "free": 50,
-        "verified": 16
+        "verified": 17
       }
     }
   ],
   "counts": {
     "municipalities": 1734,
-    "files": 8469,
+    "files": 8470,
     "warnings": 1078,
     "warningsByKind": {
       "file_not_in_registry_systems": 1078
@@ -49688,7 +49688,8 @@
         "kokuho",
         "jumin",
         "kaigo",
-        "kouki"
+        "kouki",
+        "hoiku"
       ],
       "files": [
         {
@@ -49743,6 +49744,18 @@
           "system": "kouki",
           "fiscalYear": 2026,
           "url": "/data/municipalities/sagamihara/kouki-2026.json",
+          "listed": true,
+          "schemaVersion": "1.0",
+          "status": "verified",
+          "verifiedAt": null,
+          "validFrom": null,
+          "validUntil": null,
+          "updatedAt": null
+        },
+        {
+          "system": "hoiku",
+          "fiscalYear": 2026,
+          "url": "/data/municipalities/sagamihara/hoiku-2026.json",
           "listed": true,
           "schemaVersion": "1.0",
           "status": "verified",
