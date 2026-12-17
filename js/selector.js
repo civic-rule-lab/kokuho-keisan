@@ -11757,6 +11757,15 @@ const registry = {
               }
             }
           },
+          "hoiku": {
+            "name": "保育料",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/miyagi/sendai/hoiku/"
+              }
+            }
+          },
           "kakeibo": {
             "name": "まとめて試算（家計簿）",
             "pages": {
