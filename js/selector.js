@@ -19803,6 +19803,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/mito/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/mito/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -19845,6 +19858,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/hitachi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/hitachi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/hitachi/jumin/income.html"
               }
             }
           },
@@ -19893,6 +19919,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/tsuchiura/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/tsuchiura/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -19935,6 +19974,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/koga-ibaraki/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/koga-ibaraki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/koga-ibaraki/jumin/income.html"
               }
             }
           },
@@ -20028,6 +20080,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/yuki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/yuki/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -20070,6 +20135,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/ryugasaki/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/ryugasaki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/ryugasaki/jumin/income.html"
               }
             }
           },
@@ -20118,6 +20196,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/shimotsuma/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/shimotsuma/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -20160,6 +20251,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/joso/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/joso/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/joso/jumin/income.html"
               }
             }
           },
@@ -20250,6 +20354,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/takahagi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/takahagi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/takahagi/jumin/income.html"
               }
             }
           },
@@ -20388,6 +20505,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/toride/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/toride/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -20430,6 +20560,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/ushiku/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/ushiku/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/ushiku/jumin/income.html"
               }
             }
           },
@@ -20478,6 +20621,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/tsukuba/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/tsukuba/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -20520,6 +20676,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/hitachinaka/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/hitachinaka/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/hitachinaka/jumin/income.html"
               }
             }
           },
@@ -20568,6 +20737,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/kashima/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/kashima/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -20610,6 +20792,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/itako/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/itako/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/itako/jumin/income.html"
               }
             }
           },
@@ -20658,6 +20853,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/moriya/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/moriya/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -20700,6 +20908,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/hitachiomiya/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/hitachiomiya/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/hitachiomiya/jumin/income.html"
               }
             }
           },
@@ -20748,6 +20969,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/naka/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/naka/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -20790,6 +21024,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/chikusei/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/chikusei/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/chikusei/jumin/income.html"
               }
             }
           },
@@ -20838,6 +21085,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/bando/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/bando/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -20880,6 +21140,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/inashiki/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/inashiki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/inashiki/jumin/income.html"
               }
             }
           },
@@ -21018,6 +21291,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/kamisu/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/kamisu/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -21063,6 +21349,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/namegata/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/namegata/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -21105,6 +21404,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/hokota/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/hokota/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/hokota/jumin/income.html"
               }
             }
           },
@@ -21198,6 +21510,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/omitama/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/omitama/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -21240,6 +21565,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/ibarakimachi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/ibarakimachi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/ibarakimachi/jumin/income.html"
               }
             }
           },
@@ -21378,6 +21716,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/tokaimura/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/tokaimura/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -21513,6 +21864,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/ami/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/ami/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -21555,6 +21919,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/kawachi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/kawachi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/kawachi/jumin/income.html"
               }
             }
           },
@@ -21690,6 +22067,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/sakaimachi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/sakaimachi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/sakaimachi/jumin/income.html"
               }
             }
           },
@@ -81098,6 +81488,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/yatsushiro/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/yatsushiro/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81140,6 +81543,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/hitoyoshi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/hitoyoshi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/hitoyoshi/jumin/income.html"
               }
             }
           },
@@ -81188,6 +81604,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/arao/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/arao/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81230,6 +81659,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/minamata/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/minamata/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/minamata/jumin/income.html"
               }
             }
           },
@@ -81278,6 +81720,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/tamana/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/tamana/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81323,6 +81778,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/yamaga/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/yamaga/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81365,6 +81833,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/kikuchi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/kikuchi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/kikuchi/jumin/income.html"
               }
             }
           },
@@ -81458,6 +81939,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/kamiamakusa/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/kamiamakusa/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81503,6 +81997,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/ukishi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/ukishi/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81545,6 +82052,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/aso/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/aso/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/aso/jumin/income.html"
               }
             }
           },
@@ -81683,6 +82203,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/misatokuma/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/misatokuma/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81725,6 +82258,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/gyokuto/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/gyokuto/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/gyokuto/jumin/income.html"
               }
             }
           },
@@ -81863,6 +82409,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/nagomi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/nagomi/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81905,6 +82464,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/otsumachi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/otsumachi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/otsumachi/jumin/income.html"
               }
             }
           },
@@ -81953,6 +82525,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/kikuyo/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/kikuyo/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -81998,6 +82583,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/minamioguni/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/minamioguni/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -82040,6 +82638,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/oguni/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/oguni/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/oguni/jumin/income.html"
               }
             }
           },
@@ -82178,6 +82789,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/nishiharamura/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/nishiharamura/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -82220,6 +82844,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/minamiaso/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/minamiaso/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/minamiaso/jumin/income.html"
               }
             }
           },
@@ -82268,6 +82905,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/mifune/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/mifune/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -82310,6 +82960,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/kashimacho/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/kashimacho/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/kashimacho/jumin/income.html"
               }
             }
           },
@@ -82448,6 +83111,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/yamatomachi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/yamatomachi/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -82490,6 +83166,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/hikawa/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/hikawa/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/hikawa/jumin/income.html"
               }
             }
           },
@@ -82538,6 +83227,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/ashikita/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/ashikita/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -82580,6 +83282,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/tsunagi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/tsunagi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/tsunagi/jumin/income.html"
               }
             }
           },
@@ -82670,6 +83385,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kumamoto/taragi/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kumamoto/taragi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kumamoto/taragi/jumin/income.html"
               }
             }
           },
@@ -85478,6 +86206,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/kanoya/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/kanoya/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -85523,6 +86264,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/makurazaki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/makurazaki/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -85565,6 +86319,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/akune/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/akune/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/akune/jumin/income.html"
               }
             }
           },
@@ -85658,6 +86425,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/ibusuki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/ibusuki/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -85700,6 +86480,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/nishinoomote/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/nishinoomote/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/nishinoomote/jumin/income.html"
               }
             }
           },
@@ -85838,6 +86631,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/hioki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/hioki/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -85880,6 +86686,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/soo/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/soo/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/soo/jumin/income.html"
               }
             }
           },
@@ -85928,6 +86747,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/kirishima/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/kirishima/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -85970,6 +86802,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/ichikushikino/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/ichikushikino/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/ichikushikino/jumin/income.html"
               }
             }
           },
@@ -86108,6 +86953,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/amami/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/amami/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -86150,6 +87008,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/minamikyshu/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/minamikyshu/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/minamikyshu/jumin/income.html"
               }
             }
           },
@@ -86198,6 +87069,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/isa/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/isa/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -86240,6 +87124,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/aira/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/aira/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/aira/jumin/income.html"
               }
             }
           },
@@ -86468,6 +87365,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/yusui/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/yusui/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -86510,6 +87420,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/osaki/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/osaki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/osaki/jumin/income.html"
               }
             }
           },
@@ -86603,6 +87526,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/kinko/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/kinko/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -86648,6 +87584,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/minamiosumi/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/minamiosumi/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -86690,6 +87639,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/kimotsuki/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/kimotsuki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/kimotsuki/jumin/income.html"
               }
             }
           },
@@ -87053,6 +88015,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/kikai/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/kikai/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -87230,6 +88205,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/kagoshima/wadomari/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/kagoshima/wadomari/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/kagoshima/wadomari/jumin/income.html"
               }
             }
           },
