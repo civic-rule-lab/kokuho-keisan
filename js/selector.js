@@ -18656,6 +18656,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/fukushima/iwaki/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/fukushima/iwaki/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -19046,6 +19059,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/fukushima/minamisoma/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/fukushima/minamisoma/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/fukushima/minamisoma/jumin/income.html"
               }
             }
           },
@@ -49867,6 +49893,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/gifu/mino/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/gifu/mino/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/gifu/mino/jumin/income.html"
               }
             }
           },

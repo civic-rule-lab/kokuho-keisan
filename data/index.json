@@ -50,8 +50,8 @@
       ],
       "fileCount": 1574,
       "statusCount": {
-        "inferred": 437,
-        "verified": 1137
+        "inferred": 434,
+        "verified": 1140
       }
     },
     {
@@ -94,9 +94,9 @@
   "counts": {
     "municipalities": 1734,
     "files": 8584,
-    "warnings": 439,
+    "warnings": 436,
     "warningsByKind": {
-      "file_not_in_registry_systems": 439
+      "file_not_in_registry_systems": 436
     }
   },
   "municipalities": [
@@ -25511,6 +25511,7 @@
       "page": "/fukushima/iwaki/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -25543,9 +25544,9 @@
           "system": "jumin",
           "fiscalYear": 2026,
           "url": "/data/municipalities/iwaki/jumin-2026.json",
-          "listed": false,
+          "listed": true,
           "schemaVersion": "1.0",
-          "status": "inferred",
+          "status": "verified",
           "verifiedAt": null,
           "validFrom": null,
           "validUntil": null,
@@ -26042,6 +26043,7 @@
       "page": "/fukushima/minamisoma/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -26074,9 +26076,9 @@
           "system": "jumin",
           "fiscalYear": 2026,
           "url": "/data/municipalities/minamisoma/jumin-2026.json",
-          "listed": false,
+          "listed": true,
           "schemaVersion": "1.0",
-          "status": "inferred",
+          "status": "verified",
           "verifiedAt": null,
           "validFrom": null,
           "validUntil": null,
@@ -68001,6 +68003,7 @@
       "page": "/gifu/mino/",
       "systems": [
         "kokuho",
+        "jumin",
         "kaigo",
         "kouki"
       ],
@@ -68033,9 +68036,9 @@
           "system": "jumin",
           "fiscalYear": 2026,
           "url": "/data/municipalities/mino/jumin-2026.json",
-          "listed": false,
+          "listed": true,
           "schemaVersion": "1.0",
-          "status": "inferred",
+          "status": "verified",
           "verifiedAt": null,
           "validFrom": null,
           "validUntil": null,
@@ -130992,12 +130995,6 @@
     },
     {
       "kind": "file_not_in_registry_systems",
-      "citySlug": "iwaki",
-      "file": "jumin-2026.json",
-      "system": "jumin"
-    },
-    {
-      "kind": "file_not_in_registry_systems",
       "citySlug": "iwakura",
       "file": "jumin-2026.json",
       "system": "jumin"
@@ -131544,12 +131541,6 @@
     },
     {
       "kind": "file_not_in_registry_systems",
-      "citySlug": "minamisoma",
-      "file": "jumin-2026.json",
-      "system": "jumin"
-    },
-    {
-      "kind": "file_not_in_registry_systems",
       "citySlug": "minamitane",
       "file": "jumin-2026.json",
       "system": "jumin"
@@ -131557,12 +131548,6 @@
     {
       "kind": "file_not_in_registry_systems",
       "citySlug": "mine",
-      "file": "jumin-2026.json",
-      "system": "jumin"
-    },
-    {
-      "kind": "file_not_in_registry_systems",
-      "citySlug": "mino",
       "file": "jumin-2026.json",
       "system": "jumin"
     },
