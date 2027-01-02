@@ -1,7 +1,7 @@
 // このファイルは自動生成されます。
 // 編集: scripts/generate-selector.js を実行してください。
 // 生成元: registry/index.json
-// 最終生成: 2027-01-01
+// 最終生成: 2027-01-02
 
 const registry = {
   "hokkaido": {
@@ -32986,6 +32986,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/chiba/sammu/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/chiba/sammu/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -40597,6 +40610,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/niigata/tainai/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/niigata/tainai/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/niigata/tainai/jumin/income.html"
               }
             }
           },
@@ -80398,6 +80424,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/fukuoka/miyawaka/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/fukuoka/miyawaka/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/fukuoka/miyawaka/jumin/income.html"
               }
             }
           },
