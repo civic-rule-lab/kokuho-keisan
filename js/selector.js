@@ -1,7 +1,7 @@
 // このファイルは自動生成されます。
 // 編集: scripts/generate-selector.js を実行してください。
 // 生成元: registry/index.json
-// 最終生成: 2027-01-02
+// 最終生成: 2027-01-03
 
 const registry = {
   "hokkaido": {
@@ -21878,6 +21878,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/ibaraki/ishioka/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/ibaraki/ishioka/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/ibaraki/ishioka/jumin/income.html"
               }
             }
           },
@@ -68620,6 +68633,19 @@ const registry = {
               }
             }
           },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/tottori/yonago/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/tottori/yonago/jumin/income.html"
+              }
+            }
+          },
           "kaigo": {
             "name": "介護保険（第1号）",
             "pages": {
@@ -68926,6 +68952,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/tottori/yazu/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/tottori/yazu/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/tottori/yazu/jumin/income.html"
               }
             }
           },
@@ -69484,6 +69523,19 @@ const registry = {
               "income": {
                 "name": "所得ベース計算",
                 "url": "/shimane/matsue/income.html"
+              }
+            }
+          },
+          "jumin": {
+            "name": "住民税",
+            "pages": {
+              "simple": {
+                "name": "かんたん計算",
+                "url": "https://seido-keisan.jp/shimane/matsue/jumin/"
+              },
+              "income": {
+                "name": "詳しく計算",
+                "url": "https://seido-keisan.jp/shimane/matsue/jumin/income.html"
               }
             }
           },
